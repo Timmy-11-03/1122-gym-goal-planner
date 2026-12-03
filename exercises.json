@@ -1,0 +1,1832 @@
+[
+ {
+  "id": "Barbell_Bench_Press_-_Medium_Grip",
+  "group": "Ngực",
+  "name": "Barbell Bench Press - Medium Grip",
+  "vi": "Đẩy ngực tạ đòn",
+  "equipment": "Tạ đòn",
+  "level": "Cơ bản",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [
+   "Vai",
+   "Tay sau"
+  ],
+  "steps": [
+   "Lie back on a flat bench. Using a medium width grip (a grip that creates a 90-degree angle in the middle of the movement between the forearms and the upper arms), lift the bar from the rack and hold it straight over you with your arms locked. This will be your starting position.",
+   "From the starting position, breathe in and begin coming down slowly until the bar touches your middle chest.",
+   "After a brief pause, push the bar back to the starting position as you breathe out. Focus on pushing the bar using your chest muscles. Lock your arms and squeeze your chest in the contracted position at the top of the motion, hold for a second and then start coming down slowly again. Tip: Ideally, lowering the weight should take about twice as long as raising it.",
+   "Repeat the movement for the prescribed amount of repetitions.",
+   "When you are done, place the bar back in the rack."
+  ],
+  "images": [
+   "img/Barbell_Bench_Press_-_Medium_Grip_0.jpg",
+   "img/Barbell_Bench_Press_-_Medium_Grip_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm trên ghế phẳng, nắm tạ đòn rộng vừa, nhấc khỏi giá và giữ thẳng tay phía trên ngực.",
+   "Hít vào, hạ đòn chậm đến giữa ngực.",
+   "Dừng ngắn, thở ra và đẩy đòn lên bằng cơ ngực; siết ngực 1 giây ở đỉnh.",
+   "Thời gian hạ nên khoảng gấp đôi thời gian đẩy. Xong hiệp thì đặt đòn lại lên giá."
+  ],
+  "mp": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "ms": [
+   "shoulder-front",
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Incline_Dumbbell_Press",
+  "group": "Ngực",
+  "name": "Incline Dumbbell Press",
+  "vi": "Đẩy ngực trên tạ đơn",
+  "equipment": "Tạ đơn",
+  "level": "Cơ bản",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [
+   "Vai",
+   "Tay sau"
+  ],
+  "steps": [
+   "Lie back on an incline bench with a dumbbell in each hand atop your thighs. The palms of your hands will be facing each other.",
+   "Then, using your thighs to help push the dumbbells up, lift the dumbbells one at a time so that you can hold them at shoulder width.",
+   "Once you have the dumbbells raised to shoulder width, rotate your wrists forward so that the palms of your hands are facing away from you. This will be your starting position.",
+   "Be sure to keep full control of the dumbbells at all times. Then breathe out and push the dumbbells up with your chest.",
+   "Lock your arms at the top, hold for a second, and then start slowly lowering the weight. Tip Ideally, lowering the weights should take about twice as long as raising them.",
+   "Repeat the movement for the prescribed amount of repetitions.",
+   "When you are done, place the dumbbells back on your thighs and then on the floor. This is the safest manner to release the dumbbells."
+  ],
+  "images": [
+   "img/Incline_Dumbbell_Press_0.jpg",
+   "img/Incline_Dumbbell_Press_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi tựa ghế dốc, đặt 2 tạ đơn trên đùi, dùng đùi trợ lực đưa từng tạ lên ngang vai.",
+   "Xoay cổ tay để lòng bàn tay hướng ra trước.",
+   "Thở ra, đẩy tạ lên, khóa tay và giữ 1 giây.",
+   "Hạ chậm. Xong hiệp thì đưa tạ về đùi rồi mới đặt xuống sàn."
+  ],
+  "mp": [
+   "chest-upper"
+  ],
+  "ms": [
+   "chest-lower",
+   "shoulder-front",
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Flat_Bench_Cable_Flyes",
+  "group": "Ngực",
+  "name": "Flat Bench Cable Flyes",
+  "vi": "Ép ngực cáp nằm ghế",
+  "equipment": "Cáp",
+  "level": "Trung cấp",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [],
+  "steps": [
+   "Position a flat bench between two low pulleys so that when you are laying on it, your chest will be lined up with the cable pulleys.",
+   "Lay flat on the bench and keep your feet on the ground.",
+   "Have someone hand you the handles on each hand. You will grab each single handle attachment with a palms up grip.",
+   "Extend your arms by your side with a slight bend on your elbows. Tip: You will keep this bend constant through the whole movement. Your arms should be parallel to the floor. This is your starting position.",
+   "Now start lifting the arms in a semi-circle motion directly in front of you by pulling the cables together until both hands meet at the top of the movement. Squeeze your chest as you perform this motion and breathe out during this movement. Also, hold the contraction for a second at the top. Tip: When performed correctly, at the top position of this movement, your arms should be perpendicular to your torso and the floor touching above your chest.",
+   "Slowly come back to the starting position.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Flat_Bench_Cable_Flyes_0.jpg",
+   "img/Flat_Bench_Cable_Flyes_1.jpg"
+  ],
+  "stepsVi": [
+   "Đặt ghế phẳng giữa 2 ròng rọc thấp, ngực thẳng hàng với cáp; nhờ người đưa tay cầm.",
+   "Nằm, chân chạm sàn, dang tay ngang song song sàn, khuỷu hơi cong và giữ nguyên góc.",
+   "Thở ra, kéo 2 tay theo vòng cung gặp nhau phía trên ngực, siết 1 giây.",
+   "Từ từ trở về vị trí đầu."
+  ],
+  "mp": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Pushups",
+  "group": "Ngực",
+  "name": "Pushups",
+  "vi": "Hít đất",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [
+   "Vai",
+   "Tay sau"
+  ],
+  "steps": [
+   "Lie on the floor face down and place your hands about 36 inches apart while holding your torso up at arms length.",
+   "Next, lower yourself downward until your chest almost touches the floor as you inhale.",
+   "Now breathe out and press your upper body back up to the starting position while squeezing your chest.",
+   "After a brief pause at the top contracted position, you can begin to lower yourself downward again for as many repetitions as needed."
+  ],
+  "images": [
+   "img/Pushups_0.jpg",
+   "img/Pushups_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm sấp, hai tay chống rộng khoảng 90 cm, duỗi thẳng tay nâng thân.",
+   "Hít vào, hạ người đến khi ngực gần chạm sàn.",
+   "Thở ra, đẩy người lên và siết ngực."
+  ],
+  "mp": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "ms": [
+   "shoulder-front",
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Dips_-_Chest_Version",
+  "group": "Ngực",
+  "name": "Dips - Chest Version",
+  "vi": "Xà kép (ngực)",
+  "equipment": "Khác",
+  "level": "Trung cấp",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [
+   "Vai",
+   "Tay sau"
+  ],
+  "steps": [
+   "For this exercise you will need access to parallel bars. To get yourself into the starting position, hold your body at arms length (arms locked) above the bars.",
+   "While breathing in, lower yourself slowly with your torso leaning forward around 30 degrees or so and your elbows flared out slightly until you feel a slight stretch in the chest.",
+   "Once you feel the stretch, use your chest to bring your body back to the starting position as you breathe out. Tip: Remember to squeeze the chest at the top of the movement for a second.",
+   "Repeat the movement for the prescribed amount of repetitions."
+  ],
+  "images": [
+   "img/Dips_-_Chest_Version_0.jpg",
+   "img/Dips_-_Chest_Version_1.jpg"
+  ],
+  "stepsVi": [
+   "Chống người trên xà kép, khóa thẳng tay.",
+   "Hít vào, hạ chậm, thân nghiêng trước khoảng 30°, khuỷu hơi mở đến khi ngực căng nhẹ.",
+   "Thở ra, dùng cơ ngực đẩy lên; siết ngực 1 giây ở đỉnh."
+  ],
+  "mp": [
+   "chest-lower"
+  ],
+  "ms": [
+   "chest-upper",
+   "shoulder-front",
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Bent_Over_Barbell_Row",
+  "group": "Lưng",
+  "name": "Bent Over Barbell Row",
+  "vi": "Chèo tạ đòn cúi người",
+  "equipment": "Tạ đòn",
+  "level": "Cơ bản",
+  "primary": [
+   "Lưng giữa"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Xô",
+   "Vai"
+  ],
+  "steps": [
+   "Holding a barbell with a pronated grip (palms facing down), bend your knees slightly and bring your torso forward, by bending at the waist, while keeping the back straight until it is almost parallel to the floor. Tip: Make sure that you keep the head up. The barbell should hang directly in front of you as your arms hang perpendicular to the floor and your torso. This is your starting position.",
+   "Now, while keeping the torso stationary, breathe out and lift the barbell to you. Keep the elbows close to the body and only use the forearms to hold the weight. At the top contracted position, squeeze the back muscles and hold for a brief pause.",
+   "Then inhale and slowly lower the barbell back to the starting position.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Bent_Over_Barbell_Row_0.jpg",
+   "img/Bent_Over_Barbell_Row_1.jpg"
+  ],
+  "stepsVi": [
+   "Cầm đòn úp tay, gối hơi chùng, gập hông đến khi thân gần song song sàn, lưng thẳng, đầu ngẩng.",
+   "Giữ thân cố định, thở ra, kéo đòn về phía thân, khuỷu sát người.",
+   "Siết cơ lưng, dừng ngắn.",
+   "Hít vào, hạ đòn chậm."
+  ],
+  "mp": [
+   "traps-mid",
+   "traps-lower"
+  ],
+  "ms": [
+   "biceps",
+   "lats-upper",
+   "lats-mid",
+   "lats-lower",
+   "deltoid-rear"
+  ]
+ },
+ {
+  "id": "Barbell_Deadlift",
+  "group": "Lưng",
+  "name": "Barbell Deadlift",
+  "vi": "Deadlift",
+  "equipment": "Tạ đòn",
+  "level": "Trung cấp",
+  "primary": [
+   "Lưng dưới"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Cẳng tay",
+   "Mông",
+   "Đùi sau",
+   "Xô",
+   "Lưng giữa",
+   "Đùi trước",
+   "Cầu vai"
+  ],
+  "steps": [
+   "Stand in front of a loaded barbell.",
+   "While keeping the back as straight as possible, bend your knees, bend forward and grasp the bar using a medium (shoulder width) overhand grip. This will be the starting position of the exercise. Tip: If it is difficult to hold on to the bar with this grip, alternate your grip or use wrist straps.",
+   "While holding the bar, start the lift by pushing with your legs while simultaneously getting your torso to the upright position as you breathe out. In the upright position, stick your chest out and contract the back by bringing the shoulder blades back. Think of how the soldiers in the military look when they are in standing in attention.",
+   "Go back to the starting position by bending at the knees while simultaneously leaning the torso forward at the waist while keeping the back straight. When the weights on the bar touch the floor you are back at the starting position and ready to perform another repetition.",
+   "Perform the amount of repetitions prescribed in the program."
+  ],
+  "images": [
+   "img/Barbell_Deadlift_0.jpg",
+   "img/Barbell_Deadlift_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng trước thanh đòn, chùng gối, gập người, nắm úp tay rộng bằng vai, lưng thẳng.",
+   "Thở ra, đạp chân đồng thời nâng thân đứng thẳng.",
+   "Ở đỉnh: ưỡn ngực, kéo hai bả vai về sau.",
+   "Gập gối và hông, lưng thẳng, hạ đòn đến khi tạ chạm sàn."
+  ],
+  "mp": [
+   "lower-back-erectors",
+   "lower-back-ql"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "forearm",
+   "forearm-flexors",
+   "forearm-extensors",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral",
+   "lats-upper",
+   "lats-mid",
+   "lats-lower",
+   "traps-mid",
+   "traps-lower",
+   "quads",
+   "traps-upper"
+  ]
+ },
+ {
+  "id": "Wide-Grip_Lat_Pulldown",
+  "group": "Lưng",
+  "name": "Wide-Grip Lat Pulldown",
+  "vi": "Kéo xô tay rộng",
+  "equipment": "Cáp",
+  "level": "Cơ bản",
+  "primary": [
+   "Xô"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Lưng giữa",
+   "Vai"
+  ],
+  "steps": [
+   "Sit down on a pull-down machine with a wide bar attached to the top pulley. Make sure that you adjust the knee pad of the machine to fit your height. These pads will prevent your body from being raised by the resistance attached to the bar.",
+   "Grab the bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+   "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+   "As you breathe out, bring the bar down until it touches your upper chest by drawing the shoulders and the upper arms down and back. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary and only the arms should move. The forearms should do no other work except for holding the bar; therefore do not try to pull down the bar using the forearms.",
+   "After a second at the contracted position squeezing your shoulder blades together, slowly raise the bar back to the starting position when your arms are fully extended and the lats are fully stretched. Inhale during this portion of the movement.",
+   "Repeat this motion for the prescribed amount of repetitions."
+  ],
+  "images": [
+   "img/Wide-Grip_Lat_Pulldown_0.jpg",
+   "img/Wide-Grip_Lat_Pulldown_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi vào máy, chỉnh đệm gối; nắm thanh rộng hơn vai, lòng bàn tay hướng ra trước.",
+   "Ngả thân khoảng 30°, ưỡn ngực.",
+   "Thở ra, kéo vai và bắp tay xuống đến khi thanh chạm ngực trên, siết bả vai 1 giây. Giữ thân cố định.",
+   "Hít vào, trả thanh chậm đến khi tay duỗi và xô căng hết."
+  ],
+  "mp": [
+   "lats-upper",
+   "lats-mid",
+   "lats-lower"
+  ],
+  "ms": [
+   "biceps",
+   "traps-mid",
+   "traps-lower",
+   "deltoid-rear"
+  ]
+ },
+ {
+  "id": "Seated_Cable_Rows",
+  "group": "Lưng",
+  "name": "Seated Cable Rows",
+  "vi": "Chèo cáp ngồi",
+  "equipment": "Cáp",
+  "level": "Cơ bản",
+  "primary": [
+   "Lưng giữa"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Xô",
+   "Vai"
+  ],
+  "steps": [
+   "For this exercise you will need access to a low pulley row machine with a V-bar. Note: The V-bar will enable you to have a neutral grip where the palms of your hands face each other. To get into the starting position, first sit down on the machine and place your feet on the front platform or crossbar provided making sure that your knees are slightly bent and not locked.",
+   "Lean over as you keep the natural alignment of your back and grab the V-bar handles.",
+   "With your arms extended pull back until your torso is at a 90-degree angle from your legs. Your back should be slightly arched and your chest should be sticking out. You should be feeling a nice stretch on your lats as you hold the bar in front of you. This is the starting position of the exercise.",
+   "Keeping the torso stationary, pull the handles back towards your torso while keeping the arms close to it until you touch the abdominals. Breathe out as you perform that movement. At that point you should be squeezing your back muscles hard. Hold that contraction for a second and slowly go back to the original position while breathing in.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Seated_Cable_Rows_0.jpg",
+   "img/Seated_Cable_Rows_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi vào máy với tay cầm chữ V, đặt chân lên bệ, gối hơi cong.",
+   "Nắm tay cầm, đưa thân về góc 90° với chân, ưỡn ngực.",
+   "Giữ thân cố định, thở ra, kéo về bụng, khuỷu sát người, siết lưng 1 giây.",
+   "Hít vào, trả về chậm."
+  ],
+  "mp": [
+   "traps-mid",
+   "traps-lower"
+  ],
+  "ms": [
+   "biceps",
+   "lats-upper",
+   "lats-mid",
+   "lats-lower",
+   "deltoid-rear"
+  ]
+ },
+ {
+  "id": "Pullups",
+  "group": "Lưng",
+  "name": "Pullups",
+  "vi": "Hít xà đơn",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Xô"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Lưng giữa"
+  ],
+  "steps": [
+   "Grab the pull-up bar with the palms facing forward using the prescribed grip. Note on grips: For a wide grip, your hands need to be spaced out at a distance wider than your shoulder width. For a medium grip, your hands need to be spaced out at a distance equal to your shoulder width and for a close grip at a distance smaller than your shoulder width.",
+   "As you have both arms extended in front of you holding the bar at the chosen grip width, bring your torso back around 30 degrees or so while creating a curvature on your lower back and sticking your chest out. This is your starting position.",
+   "Pull your torso up until the bar touches your upper chest by drawing the shoulders and the upper arms down and back. Exhale as you perform this portion of the movement. Tip: Concentrate on squeezing the back muscles once you reach the full contracted position. The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+   "After a second on the contracted position, start to inhale and slowly lower your torso back to the starting position when your arms are fully extended and the lats are fully stretched.",
+   "Repeat this motion for the prescribed amount of repetitions."
+  ],
+  "images": [
+   "img/Pullups_0.jpg",
+   "img/Pullups_1.jpg"
+  ],
+  "stepsVi": [
+   "Nắm xà, lòng bàn tay hướng ra trước, rộng theo ý muốn; ưỡn ngực, hơi ngả thân.",
+   "Thở ra, kéo vai và khuỷu xuống để nâng người đến khi ngực trên gần chạm xà.",
+   "Siết lưng 1 giây.",
+   "Hít vào, hạ chậm đến khi tay duỗi thẳng."
+  ],
+  "mp": [
+   "lats-upper",
+   "lats-mid",
+   "lats-lower"
+  ],
+  "ms": [
+   "biceps",
+   "traps-mid",
+   "traps-lower"
+  ]
+ },
+ {
+  "id": "Standing_Military_Press",
+  "group": "Vai",
+  "name": "Standing Military Press",
+  "vi": "Đẩy vai tạ đòn đứng",
+  "equipment": "Tạ đòn",
+  "level": "Cơ bản",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [
+   "Tay sau"
+  ],
+  "steps": [
+   "Start by placing a barbell that is about chest high on a squat rack. Once you have selected the weights, grab the barbell using a pronated (palms facing forward) grip. Make sure to grip the bar wider than shoulder width apart from each other.",
+   "Slightly bend the knees and place the barbell on your collar bone. Lift the barbell up keeping it lying on your chest. Take a step back and position your feet shoulder width apart from each other.",
+   "Once you pick up the barbell with the correct grip length, lift the bar up over your head by locking your arms. Hold at about shoulder level and slightly in front of your head. This is your starting position.",
+   "Lower the bar down to the collarbone slowly as you inhale.",
+   "Lift the bar back up to the starting position as you exhale.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Standing_Military_Press_0.jpg",
+   "img/Standing_Military_Press_1.jpg"
+  ],
+  "stepsVi": [
+   "Đặt đòn trên giá ngang ngực, nắm rộng hơn vai, đỡ đòn ở xương đòn, lùi ra, chân rộng bằng vai, gối hơi chùng.",
+   "Đẩy đòn qua đầu để vào vị trí chuẩn bị.",
+   "Hít vào, hạ đòn chậm về xương đòn.",
+   "Thở ra, đẩy đòn lên."
+  ],
+  "mp": [
+   "shoulder-front",
+   "shoulder-side"
+  ],
+  "ms": [
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Dumbbell_Shoulder_Press",
+  "group": "Vai",
+  "name": "Dumbbell Shoulder Press",
+  "vi": "Đẩy vai tạ đơn",
+  "equipment": "Tạ đơn",
+  "level": "Trung cấp",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [
+   "Tay sau"
+  ],
+  "steps": [
+   "While holding a dumbbell in each hand, sit on a military press bench or utility bench that has back support. Place the dumbbells upright on top of your thighs.",
+   "Now raise the dumbbells to shoulder height one at a time using your thighs to help propel them up into position.",
+   "Make sure to rotate your wrists so that the palms of your hands are facing forward. This is your starting position.",
+   "Now, exhale and push the dumbbells upward until they touch at the top.",
+   "Then, after a brief pause at the top contracted position, slowly lower the weights back down to the starting position while inhaling.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Dumbbell_Shoulder_Press_0.jpg",
+   "img/Dumbbell_Shoulder_Press_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi ghế có tựa lưng, dùng đùi trợ lực đưa từng tạ lên ngang vai, lòng bàn tay hướng trước.",
+   "Thở ra, đẩy tạ lên đến khi chạm nhau.",
+   "Dừng ngắn, hít vào, hạ chậm."
+  ],
+  "mp": [
+   "shoulder-front",
+   "shoulder-side"
+  ],
+  "ms": [
+   "triceps-long",
+   "triceps-lateral"
+  ]
+ },
+ {
+  "id": "Side_Lateral_Raise",
+  "group": "Vai",
+  "name": "Side Lateral Raise",
+  "vi": "Dang vai ngang",
+  "equipment": "Tạ đơn",
+  "level": "Cơ bản",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [],
+  "steps": [
+   "Pick a couple of dumbbells and stand with a straight torso and the dumbbells by your side at arms length with the palms of the hand facing you. This will be your starting position.",
+   "While maintaining the torso in a stationary position (no swinging), lift the dumbbells to your side with a slight bend on the elbow and the hands slightly tilted forward as if pouring water in a glass. Continue to go up until you arms are parallel to the floor. Exhale as you execute this movement and pause for a second at the top.",
+   "Lower the dumbbells back down slowly to the starting position as you inhale.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Side_Lateral_Raise_0.jpg",
+   "img/Side_Lateral_Raise_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng thẳng, hai tay cầm tạ bên hông, lòng bàn tay hướng vào người.",
+   "Không đung đưa, thở ra, nâng tạ sang hai bên, khuỷu hơi cong, bàn tay nghiêng nhẹ như rót nước.",
+   "Nâng đến khi tay song song sàn, dừng 1 giây.",
+   "Hít vào, hạ chậm."
+  ],
+  "mp": [
+   "shoulder-side"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Face_Pull",
+  "group": "Vai",
+  "name": "Face Pull",
+  "vi": "Kéo cáp ngang mặt",
+  "equipment": "Cáp",
+  "level": "Trung cấp",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [
+   "Lưng giữa"
+  ],
+  "steps": [
+   "Facing a high pulley with a rope or dual handles attached, pull the weight directly towards your face, separating your hands as you do so. Keep your upper arms parallel to the ground."
+  ],
+  "images": [
+   "img/Face_Pull_0.jpg",
+   "img/Face_Pull_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng đối diện ròng rọc cao gắn dây thừng hoặc 2 tay cầm.",
+   "Kéo về phía mặt, đồng thời tách hai tay ra.",
+   "Giữ bắp tay song song sàn."
+  ],
+  "mp": [
+   "deltoid-rear"
+  ],
+  "ms": [
+   "traps-mid",
+   "traps-lower"
+  ]
+ },
+ {
+  "id": "Reverse_Machine_Flyes",
+  "group": "Vai",
+  "name": "Reverse Machine Flyes",
+  "vi": "Ép vai sau máy",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [],
+  "steps": [
+   "Adjust the handles so that they are fully to the rear. Make an appropriate weight selection and adjust the seat height so the handles are at shoulder level. Grasp the handles with your hands facing inwards. This will be your starting position.",
+   "In a semicircular motion, pull your hands out to your side and back, contracting your rear delts.",
+   "Keep your arms slightly bent throughout the movement, with all of the motion occurring at the shoulder joint.",
+   "Pause at the rear of the movement, and slowly return the weight to the starting position."
+  ],
+  "images": [
+   "img/Reverse_Machine_Flyes_0.jpg",
+   "img/Reverse_Machine_Flyes_1.jpg"
+  ],
+  "stepsVi": [
+   "Đưa tay cầm về hết phía sau, chọn tạ, chỉnh ghế để tay cầm ngang vai.",
+   "Nắm tay cầm, lòng bàn tay hướng vào nhau.",
+   "Kéo theo vòng cung ra sau bằng vai sau, khuỷu hơi cong, chỉ chuyển động ở khớp vai.",
+   "Dừng, trả về chậm."
+  ],
+  "mp": [
+   "deltoid-rear"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Barbell_Curl",
+  "group": "Tay",
+  "name": "Barbell Curl",
+  "vi": "Cuốn tay trước tạ đòn",
+  "equipment": "Tạ đòn",
+  "level": "Cơ bản",
+  "primary": [
+   "Tay trước"
+  ],
+  "secondary": [
+   "Cẳng tay"
+  ],
+  "steps": [
+   "Stand up with your torso upright while holding a barbell at a shoulder-width grip. The palm of your hands should be facing forward and the elbows should be close to the torso. This will be your starting position.",
+   "While holding the upper arms stationary, curl the weights forward while contracting the biceps as you breathe out. Tip: Only the forearms should move.",
+   "Continue the movement until your biceps are fully contracted and the bar is at shoulder level. Hold the contracted position for a second and squeeze the biceps hard.",
+   "Slowly begin to bring the bar back to starting position as your breathe in.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Barbell_Curl_0.jpg",
+   "img/Barbell_Curl_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng thẳng, cầm đòn rộng bằng vai, lòng bàn tay hướng trước, khuỷu sát thân.",
+   "Giữ bắp tay cố định, thở ra, cuốn đòn lên ngang vai.",
+   "Siết tay trước 1 giây.",
+   "Hít vào, hạ chậm."
+  ],
+  "mp": [
+   "biceps"
+  ],
+  "ms": [
+   "forearm",
+   "forearm-flexors",
+   "forearm-extensors"
+  ]
+ },
+ {
+  "id": "Hammer_Curls",
+  "group": "Tay",
+  "name": "Hammer Curls",
+  "vi": "Cuốn tạ kiểu búa",
+  "equipment": "Tạ đơn",
+  "level": "Cơ bản",
+  "primary": [
+   "Tay trước"
+  ],
+  "secondary": [],
+  "steps": [
+   "Stand up with your torso upright and a dumbbell on each hand being held at arms length. The elbows should be close to the torso.",
+   "The palms of the hands should be facing your torso. This will be your starting position.",
+   "Now, while holding your upper arm stationary, exhale and curl the weight forward while contracting the biceps. Continue to raise the weight until the biceps are fully contracted and the dumbbell is at shoulder level. Hold the contracted position for a brief moment as you squeeze the biceps. Tip: Focus on keeping the elbow stationary and only moving your forearm.",
+   "After the brief pause, inhale and slowly begin the lower the dumbbells back down to the starting position.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Hammer_Curls_0.jpg",
+   "img/Hammer_Curls_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng thẳng, cầm 2 tạ, lòng bàn tay hướng vào thân, khuỷu sát người.",
+   "Thở ra, cuốn tạ lên ngang vai, chỉ cẳng tay chuyển động.",
+   "Siết ngắn.",
+   "Hít vào, hạ chậm."
+  ],
+  "mp": [
+   "biceps"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Triceps_Pushdown",
+  "group": "Tay",
+  "name": "Triceps Pushdown",
+  "vi": "Đẩy cáp tay sau",
+  "equipment": "Cáp",
+  "level": "Cơ bản",
+  "primary": [
+   "Tay sau"
+  ],
+  "secondary": [],
+  "steps": [
+   "Attach a straight or angled bar to a high pulley and grab with an overhand grip (palms facing down) at shoulder width.",
+   "Standing upright with the torso straight and a very small inclination forward, bring the upper arms close to your body and perpendicular to the floor. The forearms should be pointing up towards the pulley as they hold the bar. This is your starting position.",
+   "Using the triceps, bring the bar down until it touches the front of your thighs and the arms are fully extended perpendicular to the floor. The upper arms should always remain stationary next to your torso and only the forearms should move. Exhale as you perform this movement.",
+   "After a second hold at the contracted position, bring the bar slowly up to the starting point. Breathe in as you perform this step.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Triceps_Pushdown_0.jpg",
+   "img/Triceps_Pushdown_1.jpg"
+  ],
+  "stepsVi": [
+   "Gắn thanh vào ròng rọc cao, nắm úp tay rộng bằng vai.",
+   "Thân hơi nghiêng trước, bắp tay sát người.",
+   "Thở ra, ấn thanh xuống đến khi tay duỗi thẳng, chạm trước đùi; giữ 1 giây.",
+   "Hít vào, đưa thanh lên chậm."
+  ],
+  "mp": [
+   "triceps-long",
+   "triceps-lateral"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Push-Ups_-_Close_Triceps_Position",
+  "group": "Tay",
+  "name": "Push-Ups - Close Triceps Position",
+  "vi": "Hít đất tay hẹp",
+  "equipment": "Bodyweight",
+  "level": "Trung cấp",
+  "primary": [
+   "Tay sau"
+  ],
+  "secondary": [
+   "Ngực",
+   "Vai"
+  ],
+  "steps": [
+   "Lie on the floor face down and place your hands closer than shoulder width for a close hand position. Make sure that you are holding your torso up at arms' length.",
+   "Lower yourself until your chest almost touches the floor as you inhale.",
+   "Using your triceps and some of your pectoral muscles, press your upper body back up to the starting position and squeeze your chest. Breathe out as you perform this step.",
+   "After a second pause at the contracted position, repeat the movement for the prescribed amount of repetitions."
+  ],
+  "images": [
+   "img/Push-Ups_-_Close_Triceps_Position_0.jpg",
+   "img/Push-Ups_-_Close_Triceps_Position_1.jpg"
+  ],
+  "stepsVi": [
+   "Chống đẩy với hai tay đặt hẹp hơn vai.",
+   "Hít vào, hạ đến khi ngực gần chạm sàn.",
+   "Thở ra, đẩy lên bằng tay sau và ngực.",
+   "Dừng 1 giây rồi lặp lại."
+  ],
+  "mp": [
+   "triceps-long",
+   "triceps-lateral"
+  ],
+  "ms": [
+   "chest-upper",
+   "chest-lower",
+   "shoulder-front",
+   "shoulder-side",
+   "deltoid-rear"
+  ]
+ },
+ {
+  "id": "Chin-Up",
+  "group": "Tay",
+  "name": "Chin-Up",
+  "vi": "Hít xà tay ngửa",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Xô"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Cẳng tay",
+   "Lưng giữa"
+  ],
+  "steps": [
+   "Grab the pull-up bar with the palms facing your torso and a grip closer than the shoulder width.",
+   "As you have both arms extended in front of you holding the bar at the chosen grip width, keep your torso as straight as possible while creating a curvature on your lower back and sticking your chest out. This is your starting position. Tip: Keeping the torso as straight as possible maximizes biceps stimulation while minimizing back involvement.",
+   "As you breathe out, pull your torso up until your head is around the level of the pull-up bar. Concentrate on using the biceps muscles in order to perform the movement. Keep the elbows close to your body. Tip: The upper torso should remain stationary as it moves through space and only the arms should move. The forearms should do no other work other than hold the bar.",
+   "After a second of squeezing the biceps in the contracted position, slowly lower your torso back to the starting position; when your arms are fully extended. Breathe in as you perform this portion of the movement.",
+   "Repeat this motion for the prescribed amount of repetitions."
+  ],
+  "images": [
+   "img/Chin-Up_0.jpg",
+   "img/Chin-Up_1.jpg"
+  ],
+  "stepsVi": [
+   "Nắm xà hẹp hơn vai, lòng bàn tay hướng về mình.",
+   "Giữ thân thẳng, ưỡn ngực, khuỷu sát người.",
+   "Thở ra, kéo đến khi đầu ngang xà, siết tay trước 1 giây.",
+   "Hít vào, hạ chậm đến khi tay duỗi thẳng."
+  ],
+  "mp": [
+   "lats-upper",
+   "lats-mid",
+   "lats-lower"
+  ],
+  "ms": [
+   "biceps",
+   "forearm",
+   "forearm-flexors",
+   "forearm-extensors",
+   "traps-mid",
+   "traps-lower"
+  ]
+ },
+ {
+  "id": "Barbell_Squat",
+  "group": "Chân - mông",
+  "name": "Barbell Squat",
+  "vi": "Squat tạ đòn",
+  "equipment": "Tạ đòn",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau",
+   "Lưng dưới"
+  ],
+  "steps": [
+   "This exercise is best performed inside a squat rack for safety purposes. To begin, first set the bar on a rack to just below shoulder level. Once the correct height is chosen and the bar is loaded, step under the bar and place the back of your shoulders (slightly below the neck) across it.",
+   "Hold on to the bar using both arms at each side and lift it off the rack by first pushing with your legs and at the same time straightening your torso.",
+   "Step away from the rack and position your legs using a shoulder width medium stance with the toes slightly pointed out. Keep your head up at all times and also maintain a straight back. This will be your starting position. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances discussed in the foot stances section).",
+   "Begin to slowly lower the bar by bending the knees and hips as you maintain a straight posture with the head up. Continue down until the angle between the upper leg and the calves becomes slightly less than 90-degrees. Inhale as you perform this portion of the movement. Tip: If you performed the exercise correctly, the front of the knees should make an imaginary straight line with the toes that is perpendicular to the front. If your knees are past that imaginary line (if they are past your toes) then you are placing undue stress on the knee and the exercise has been performed incorrectly.",
+   "Begin to raise the bar as you exhale by pushing the floor with the heel of your foot as you straighten the legs again and go back to the starting position.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Barbell_Squat_0.jpg",
+   "img/Barbell_Squat_1.jpg"
+  ],
+  "stepsVi": [
+   "Nên tập trong khung squat. Đặt đòn thấp hơn vai, chui vào đỡ đòn trên vai sau, dưới cổ.",
+   "Nhấc đòn, bước ra, chân rộng bằng vai, mũi chân hơi mở, đầu ngẩng, lưng thẳng.",
+   "Hít vào, gập gối và hông hạ xuống đến khi góc đùi và bắp chân hơi nhỏ hơn 90°.",
+   "Thở ra, đạp gót chân đứng lên."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral",
+   "lower-back-erectors",
+   "lower-back-ql"
+  ]
+ },
+ {
+  "id": "Romanian_Deadlift",
+  "group": "Chân - mông",
+  "name": "Romanian Deadlift",
+  "vi": "Romanian deadlift",
+  "equipment": "Tạ đòn",
+  "level": "Trung cấp",
+  "primary": [
+   "Đùi sau"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Lưng dưới"
+  ],
+  "steps": [
+   "Put a barbell in front of you on the ground and grab it using a pronated (palms facing down) grip that a little wider than shoulder width. Tip: Depending on the weight used, you may need wrist wraps to perform the exercise and also a raised platform in order to allow for better range of motion.",
+   "Bend the knees slightly and keep the shins vertical, hips back and back straight. This will be your starting position.",
+   "Keeping your back and arms completely straight at all times, use your hips to lift the bar as you exhale. Tip: The movement should not be fast but steady and under control.",
+   "Once you are standing completely straight up, lower the bar by pushing the hips back, only slightly bending the knees, unlike when squatting. Tip: Take a deep breath at the start of the movement and keep your chest up. Hold your breath as you lower and exhale as you complete the movement.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Romanian_Deadlift_0.jpg",
+   "img/Romanian_Deadlift_1.jpg"
+  ],
+  "stepsVi": [
+   "Cầm đòn úp tay, rộng hơn vai một chút; gối hơi chùng, cẳng chân thẳng đứng, đẩy hông ra sau, lưng thẳng.",
+   "Thở ra, dùng hông nâng đòn, tay và lưng luôn thẳng.",
+   "Hạ bằng cách đẩy hông ra sau, gối chỉ chùng nhẹ; chuyển động chậm, có kiểm soát."
+  ],
+  "mp": [
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "lower-back-erectors",
+   "lower-back-ql"
+  ]
+ },
+ {
+  "id": "Barbell_Hip_Thrust",
+  "group": "Chân - mông",
+  "name": "Barbell Hip Thrust",
+  "vi": "Đẩy hông tạ đòn",
+  "equipment": "Tạ đòn",
+  "level": "Trung cấp",
+  "primary": [
+   "Mông"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Đùi sau"
+  ],
+  "steps": [
+   "Begin seated on the ground with a bench directly behind you. Have a loaded barbell over your legs. Using a fat bar or having a pad on the bar can greatly reduce the discomfort caused by this exercise.",
+   "Roll the bar so that it is directly above your hips, and lean back against the bench so that your shoulder blades are near the top of it.",
+   "Begin the movement by driving through your feet, extending your hips vertically through the bar. Your weight should be supported by your shoulder blades and your feet. Extend as far as possible, then reverse the motion to return to the starting position."
+  ],
+  "images": [
+   "img/Barbell_Hip_Thrust_0.jpg",
+   "img/Barbell_Hip_Thrust_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi trên sàn, lưng tựa cạnh ghế, đòn đặt qua hông (nên dùng đệm).",
+   "Tựa phần bả vai lên mép ghế.",
+   "Đạp bàn chân, đẩy hông lên cao nhất có thể.",
+   "Hạ về vị trí đầu."
+  ],
+  "mp": [
+   "gluteus-maximus",
+   "gluteus-medius"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Leg_Press",
+  "group": "Chân - mông",
+  "name": "Leg Press",
+  "vi": "Đạp đùi",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "Using a leg press machine, sit down on the machine and place your legs on the platform directly in front of you at a medium (shoulder width) foot stance. (Note: For the purposes of this discussion we will use the medium stance described above which targets overall development; however you can choose any of the three stances described in the foot positioning section).",
+   "Lower the safety bars holding the weighted platform in place and press the platform all the way up until your legs are fully extended in front of you. Tip: Make sure that you do not lock your knees. Your torso and the legs should make a perfect 90-degree angle. This will be your starting position.",
+   "As you inhale, slowly lower the platform until your upper and lower legs make a 90-degree angle.",
+   "Pushing mainly with the heels of your feet and using the quadriceps go back to the starting position as you exhale.",
+   "Repeat for the recommended amount of repetitions and ensure to lock the safety pins properly once you are done. You do not want that platform falling on you fully loaded."
+  ],
+  "images": [
+   "img/Leg_Press_0.jpg",
+   "img/Leg_Press_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi vào máy, đặt chân rộng bằng vai trên bàn đạp.",
+   "Mở chốt an toàn, đẩy bàn đạp lên đến khi chân gần thẳng, không khóa gối.",
+   "Hít vào, hạ chậm đến khi gối gập 90°.",
+   "Thở ra, đạp bằng gót. Xong hiệp phải cài chốt an toàn."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Lying_Leg_Curls",
+  "group": "Chân - mông",
+  "name": "Lying Leg Curls",
+  "vi": "Móc đùi sau nằm",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi sau"
+  ],
+  "secondary": [],
+  "steps": [
+   "Adjust the machine lever to fit your height and lie face down on the leg curl machine with the pad of the lever on the back of your legs (just a few inches under the calves). Tip: Preferably use a leg curl machine that is angled as opposed to flat since an angled position is more favorable for hamstrings recruitment.",
+   "Keeping the torso flat on the bench, ensure your legs are fully stretched and grab the side handles of the machine. Position your toes straight (or you can also use any of the other two stances described on the foot positioning section). This will be your starting position.",
+   "As you exhale, curl your legs up as far as possible without lifting the upper legs from the pad. Once you hit the fully contracted position, hold it for a second.",
+   "As you inhale, bring the legs back to the initial position. Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Lying_Leg_Curls_0.jpg",
+   "img/Lying_Leg_Curls_1.jpg"
+  ],
+  "stepsVi": [
+   "Chỉnh máy, nằm sấp, đệm đặt sau cổ chân, dưới bắp chân.",
+   "Ép thân xuống ghế, nắm tay vịn, duỗi thẳng chân.",
+   "Thở ra, cuốn chân lên tối đa mà không nhấc đùi, giữ 1 giây.",
+   "Hít vào, hạ về."
+  ],
+  "mp": [
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Bodyweight_Squat",
+  "group": "Chân - mông",
+  "name": "Bodyweight Squat",
+  "vi": "Squat không tạ",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "Stand with your feet shoulder width apart. You can place your hands behind your head. This will be your starting position.",
+   "Begin the movement by flexing your knees and hips, sitting back with your hips.",
+   "Continue down to full depth if you are able,and quickly reverse the motion until you return to the starting position. As you squat, keep your head and chest up and push your knees out."
+  ],
+  "images": [
+   "img/Bodyweight_Squat_0.jpg",
+   "img/Bodyweight_Squat_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng chân rộng bằng vai, có thể đặt tay sau đầu.",
+   "Gập gối và hông, ngồi hông ra sau, xuống sâu nhất có thể.",
+   "Giữ đầu và ngực ngẩng, đẩy gối ra ngoài, rồi đứng lên."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Dumbbell_Lunges",
+  "group": "Chân - mông",
+  "name": "Dumbbell Lunges",
+  "vi": "Chùng chân tạ đơn",
+  "equipment": "Tạ đơn",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "Stand with your torso upright holding two dumbbells in your hands by your sides. This will be your starting position.",
+   "Step forward with your right leg around 2 feet or so from the foot being left stationary behind and lower your upper body down, while keeping the torso upright and maintaining balance. Inhale as you go down. Note: As in the other exercises, do not allow your knee to go forward beyond your toes as you come down, as this will put undue stress on the knee joint. Make sure that you keep your front shin perpendicular to the ground.",
+   "Using mainly the heel of your foot, push up and go back to the starting position as you exhale.",
+   "Repeat the movement for the recommended amount of repetitions and then perform with the left leg."
+  ],
+  "images": [
+   "img/Dumbbell_Lunges_0.jpg",
+   "img/Dumbbell_Lunges_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng thẳng, hai tay cầm tạ bên hông.",
+   "Hít vào, bước chân phải lên khoảng 60 cm, hạ người, thân thẳng, cẳng chân trước vuông góc sàn.",
+   "Thở ra, đạp gót trở về.",
+   "Đủ số lần thì đổi chân."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Crunches",
+  "group": "Core",
+  "name": "Crunches",
+  "vi": "Gập bụng",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Bụng"
+  ],
+  "secondary": [],
+  "steps": [
+   "Lie flat on your back with your feet flat on the ground, or resting on a bench with your knees bent at a 90 degree angle. If you are resting your feet on a bench, place them three to four inches apart and point your toes inward so they touch.",
+   "Now place your hands lightly on either side of your head keeping your elbows in. Tip: Don't lock your fingers behind your head.",
+   "While pushing the small of your back down in the floor to better isolate your abdominal muscles, begin to roll your shoulders off the floor.",
+   "Continue to push down as hard as you can with your lower back as you contract your abdominals and exhale. Your shoulders should come up off the floor only about four inches, and your lower back should remain on the floor. At the top of the movement, contract your abdominals hard and keep the contraction for a second. Tip: Focus on slow, controlled movement - don't cheat yourself by using momentum.",
+   "After the one second contraction, begin to come down slowly again to the starting position as you inhale.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Crunches_0.jpg",
+   "img/Crunches_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm ngửa, gối gập, tay đặt nhẹ hai bên đầu, không đan sau gáy.",
+   "Ép lưng dưới xuống sàn, thở ra, cuộn vai lên khoảng 10 cm.",
+   "Siết bụng 1 giây.",
+   "Hít vào, hạ chậm, không dùng đà."
+  ],
+  "mp": [
+   "abs-upper",
+   "abs-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Cable_Crunch",
+  "group": "Core",
+  "name": "Cable Crunch",
+  "vi": "Gập bụng với cáp",
+  "equipment": "Cáp",
+  "level": "Cơ bản",
+  "primary": [
+   "Bụng"
+  ],
+  "secondary": [],
+  "steps": [
+   "Kneel below a high pulley that contains a rope attachment.",
+   "Grasp cable rope attachment and lower the rope until your hands are placed next to your face.",
+   "Flex your hips slightly and allow the weight to hyperextend the lower back. This will be your starting position.",
+   "With the hips stationary, flex the waist as you contract the abs so that the elbows travel towards the middle of the thighs. Exhale as you perform this portion of the movement and hold the contraction for a second.",
+   "Slowly return to the starting position as you inhale. Tip: Make sure that you keep constant tension on the abs throughout the movement. Also, do not choose a weight so heavy that the lower back handles the brunt of the work.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Cable_Crunch_0.jpg",
+   "img/Cable_Crunch_1.jpg"
+  ],
+  "stepsVi": [
+   "Quỳ dưới ròng rọc cao, cầm dây thừng đặt hai tay cạnh mặt.",
+   "Hông cố định, thở ra, gập bụng đưa khuỷu về giữa đùi, giữ 1 giây.",
+   "Hít vào, trở về chậm. Không chọn tạ quá nặng khiến lưng dưới chịu lực."
+  ],
+  "mp": [
+   "abs-upper",
+   "abs-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Standing_Cable_Wood_Chop",
+  "group": "Core",
+  "name": "Standing Cable Wood Chop",
+  "vi": "Chặt gỗ với cáp",
+  "equipment": "Cáp",
+  "level": "Cơ bản",
+  "primary": [
+   "Bụng"
+  ],
+  "secondary": [
+   "Vai"
+  ],
+  "steps": [
+   "Connect a standard handle to a tower, and move the cable to the highest pulley position.",
+   "With your side to the cable, grab the handle with one hand and step away from the tower. You should be approximately arm's length away from the pulley, with the tension of the weight on the cable. Your outstretched arm should be aligned with the cable.",
+   "With your feet positioned shoulder width apart, reach upward with your other hand and grab the handle with both hands. Your arms should still be fully extended.",
+   "In one motion, pull the handle down and across your body to your front knee while rotating your torso.",
+   "Keep your back and arms straight and core tight while you pivot your back foot and bend your knees to get a full range of motion.",
+   "Maintain your stance and straight arms. Return to the neutral position in a slow and controlled manner.",
+   "Repeat to failure.",
+   "Then, reposition and repeat the same series of movements on the opposite side."
+  ],
+  "images": [
+   "img/Standing_Cable_Wood_Chop_0.jpg",
+   "img/Standing_Cable_Wood_Chop_1.jpg"
+  ],
+  "stepsVi": [
+   "Đặt cáp ở vị trí cao nhất, đứng nghiêng, cầm tay nắm bằng cả hai tay, tay thẳng.",
+   "Kéo chéo qua người xuống gối bên kia, xoay thân, siết core, xoay chân sau.",
+   "Trở về chậm.",
+   "Lặp lại rồi đổi bên."
+  ],
+  "mp": [
+   "obliques"
+  ],
+  "ms": [
+   "abs-upper",
+   "abs-lower",
+   "shoulder-front"
+  ]
+ },
+ {
+  "id": "Plank",
+  "group": "Core",
+  "name": "Plank",
+  "vi": "Plank",
+  "equipment": "Bodyweight",
+  "level": "Cơ bản",
+  "primary": [
+   "Bụng"
+  ],
+  "secondary": [],
+  "steps": [
+   "Get into a prone position on the floor, supporting your weight on your toes and your forearms. Your arms are bent and directly below the shoulder.",
+   "Keep your body straight at all times, and hold this position as long as possible. To increase difficulty, an arm or leg can be raised."
+  ],
+  "images": [
+   "img/Plank_0.jpg",
+   "img/Plank_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm sấp, chống bằng cẳng tay và mũi chân, khuỷu ngay dưới vai.",
+   "Giữ thân thẳng lâu nhất có thể.",
+   "Tăng độ khó bằng cách nhấc một tay hoặc một chân."
+  ],
+  "mp": [
+   "abs-upper",
+   "abs-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Hanging_Leg_Raise",
+  "group": "Core",
+  "name": "Hanging Leg Raise",
+  "vi": "Treo xà nâng chân",
+  "equipment": "Bodyweight",
+  "level": "Nâng cao",
+  "primary": [
+   "Bụng"
+  ],
+  "secondary": [],
+  "steps": [
+   "Hang from a chin-up bar with both arms extended at arms length in top of you using either a wide grip or a medium grip. The legs should be straight down with the pelvis rolled slightly backwards. This will be your starting position.",
+   "Raise your legs until the torso makes a 90-degree angle with the legs. Exhale as you perform this movement and hold the contraction for a second or so.",
+   "Go back slowly to the starting position as you breathe in.",
+   "Repeat for the recommended amount of repetitions."
+  ],
+  "images": [
+   "img/Hanging_Leg_Raise_0.jpg",
+   "img/Hanging_Leg_Raise_1.jpg"
+  ],
+  "stepsVi": [
+   "Treo người trên xà, tay duỗi thẳng, chân thẳng.",
+   "Thở ra, nâng chân đến khi vuông góc với thân, giữ 1 giây.",
+   "Hít vào, hạ chậm."
+  ],
+  "mp": [
+   "abs-upper",
+   "abs-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Walking_Treadmill",
+  "group": "Cardio",
+  "name": "Walking, Treadmill",
+  "vi": "Đi bộ máy",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+   "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than walking outside. When walking, you should move at a moderate to fast pace, not a leisurely one. Being an activity of lower intensity, walking doesn't burn as many calories as some other activities, but still provides great benefit. A 150 lb person will burn about 175 calories walking 4 miles per hour for 30 minutes, compared to 450 calories running twice as fast. Maintain proper posture as you walk, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+  ],
+  "images": [
+   "img/Walking_Treadmill_0.jpg",
+   "img/Walking_Treadmill_1.jpg"
+  ],
+  "stepsVi": [
+   "Bước lên máy, chọn chế độ thủ công hoặc chương trình.",
+   "Chỉnh độ dốc để thay đổi cường độ.",
+   "Đi tốc độ vừa đến nhanh, giữ tư thế thẳng; chỉ vịn tay khi cần."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Running_Treadmill",
+  "group": "Cardio",
+  "name": "Running, Treadmill",
+  "vi": "Chạy máy",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "To begin, step onto the treadmill and select the desired option from the menu. Most treadmills have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+   "Treadmills offer convenience, cardiovascular benefits, and usually have less impact than running outside. A 150 lb person will burn over 450 calories running 8 miles per hour for 30 minutes. Maintain proper posture as you run, and only hold onto the handles when necessary, such as when dismounting or checking your heart rate."
+  ],
+  "images": [
+   "img/Running_Treadmill_0.jpg",
+   "img/Running_Treadmill_1.jpg"
+  ],
+  "stepsVi": [
+   "Bước lên máy, chọn chế độ hoặc chương trình.",
+   "Chỉnh độ dốc để thay đổi cường độ.",
+   "Chạy với tư thế thẳng; chỉ vịn tay khi cần."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Bicycling_Stationary",
+  "group": "Cardio",
+  "name": "Bicycling, Stationary",
+  "vi": "Xe đạp tại chỗ",
+  "equipment": "Máy",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "To begin, seat yourself on the bike and adjust the seat to your height.",
+   "Select the desired option from the menu. You may have to start pedaling to turn it on. You can use the manual setting, or you can select a program to use. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. The level of resistance can be changed throughout the workout. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+  ],
+  "images": [
+   "img/Bicycling_Stationary_0.jpg",
+   "img/Bicycling_Stationary_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi lên xe, chỉnh yên theo chiều cao.",
+   "Chọn chế độ, bắt đầu đạp.",
+   "Điều chỉnh kháng lực trong lúc tập; theo dõi nhịp tim qua tay cầm."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Elliptical_Trainer",
+  "group": "Cardio",
+  "name": "Elliptical Trainer",
+  "vi": "Máy elliptical",
+  "equipment": "Máy",
+  "level": "Trung cấp",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "To begin, step onto the elliptical and select the desired option from the menu. Most ellipticals have a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise. Elevation can be adjusted to change the intensity of the workout.",
+   "The handles can be used to monitor your heart rate to help you stay at an appropriate intensity."
+  ],
+  "images": [
+   "img/Elliptical_Trainer_0.jpg",
+   "img/Elliptical_Trainer_1.jpg"
+  ],
+  "stepsVi": [
+   "Bước lên máy, chọn chế độ hoặc chương trình.",
+   "Chỉnh độ dốc để thay đổi cường độ.",
+   "Theo dõi nhịp tim qua tay cầm."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Rowing_Stationary",
+  "group": "Cardio",
+  "name": "Rowing, Stationary",
+  "vi": "Máy chèo thuyền",
+  "equipment": "Máy",
+  "level": "Trung cấp",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Tay trước",
+   "Bắp chân",
+   "Mông",
+   "Đùi sau",
+   "Lưng dưới",
+   "Lưng giữa"
+  ],
+  "steps": [
+   "To begin, seat yourself on the rower. Make sure that your heels are resting comfortably against the base of the foot pedals and that the straps are secured. Select the program that you wish to use, if applicable. Sit up straight and bend forward at the hips.",
+   "There are three phases of movement when using a rower. The first phase is when you come forward on the rower. Your knees are bent and against your chest. Your upper body is leaning slightly forward while still maintaining good posture. Next, push against the foot pedals and extend your legs while bringing your hands to your upper abdominal area, squeezing your shoulders back as you do so. To avoid straining your back, use primarily your leg and hip muscles.",
+   "The recovery phase simply involves straightening your arms, bending the knees, and bringing your body forward again as you transition back into the first phase."
+  ],
+  "images": [
+   "img/Rowing_Stationary_0.jpg",
+   "img/Rowing_Stationary_1.jpg"
+  ],
+  "stepsVi": [
+   "Ngồi lên máy, đặt gót chắc trên bàn đạp, cài dây.",
+   "Vào thế: gối gập sát ngực, thân hơi nghiêng trước, lưng thẳng.",
+   "Đạp duỗi chân, kéo tay về bụng trên, siết vai; dùng chủ yếu chân và hông.",
+   "Duỗi tay, gập gối, đưa thân về trước và lặp lại."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "biceps",
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral",
+   "lower-back-erectors",
+   "lower-back-ql",
+   "traps-mid",
+   "traps-lower"
+  ]
+ },
+ {
+  "id": "Stairmaster",
+  "group": "Cardio",
+  "name": "Stairmaster",
+  "vi": "Máy leo cầu thang",
+  "equipment": "Máy",
+  "level": "Trung cấp",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Mông",
+   "Đùi sau"
+  ],
+  "steps": [
+   "To begin, step onto the stairmaster and select the desired option from the menu. You can choose a manual setting, or you can select a program to run. Typically, you can enter your age and weight to estimate the amount of calories burned during exercise.",
+   "Pump your legs up and down in an established rhythm, driving the pedals down but not all the way to the floor. It is recommended that you maintain your grip on the handles so that you don't fall. The handles can be used to monitor your heart rate to help you stay at an appropriate intensity.",
+   "Stairmasters offer convenience, cardiovascular benefits, and usually have less impact than running outside. They are typically much harder than other cardio equipment. A 150 lb person will typically burn over 300 calories in 30 minutes, compared to about 175 calories walking."
+  ],
+  "images": [
+   "img/Stairmaster_0.jpg",
+   "img/Stairmaster_1.jpg"
+  ],
+  "stepsVi": [
+   "Bước lên máy, chọn chế độ.",
+   "Đạp hai chân theo nhịp đều, không đạp bàn đạp chạm đáy.",
+   "Giữ tay vịn để tránh ngã."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "gluteus-maximus",
+   "gluteus-medius",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Rope_Jumping",
+  "group": "Cardio",
+  "name": "Rope Jumping",
+  "vi": "Nhảy dây",
+  "equipment": "Khác",
+  "level": "Trung cấp",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Bắp chân",
+   "Đùi sau"
+  ],
+  "steps": [
+   "Hold an end of the rope in each hand. Position the rope behind you on the ground. Raise your arms up and turn the rope over your head bringing it down in front of you. When it reaches the ground, jump over it. Find a good turning pace that can be maintained. Different speeds and techniques can be used to introduce variation.",
+   "Rope jumping is exciting, challenges your coordination, and requires a lot of energy. A 150 lb person will burn about 350 calories jumping rope for 30 minutes, compared to over 450 calories running."
+  ],
+  "images": [
+   "img/Rope_Jumping_0.jpg",
+   "img/Rope_Jumping_1.jpg"
+  ],
+  "stepsVi": [
+   "Cầm hai đầu dây, để dây phía sau.",
+   "Vung dây qua đầu ra trước, nhảy qua khi dây chạm đất.",
+   "Giữ nhịp đều; đổi tốc độ và kiểu nhảy để đa dạng."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": [
+   "calves-gastroc-medial",
+   "calves-gastroc-lateral",
+   "calves-soleus",
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ]
+ },
+ {
+  "id": "Hamstring_Stretch",
+  "group": "Giãn cơ",
+  "name": "Hamstring Stretch",
+  "vi": "Giãn đùi sau",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi sau"
+  ],
+  "secondary": [],
+  "steps": [
+   "Lie on your back with one leg extended above you, with the hip at ninety degrees. Keep the other leg flat on the floor.",
+   "Loop a belt, band, or rope over the ball of your foot. This will be your starting position.",
+   "Pull on the belt to create tension in the calves and hamstrings. Hold this stretch for 10-30 seconds, and repeat with the other leg."
+  ],
+  "images": [
+   "img/Hamstring_Stretch_0.jpg",
+   "img/Hamstring_Stretch_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm ngửa, một chân giơ lên (hông 90°), chân kia duỗi trên sàn.",
+   "Vòng dây qua ức bàn chân, kéo đến khi căng bắp chân và đùi sau.",
+   "Giữ 10-30 giây, đổi chân."
+  ],
+  "mp": [
+   "hamstrings-medial",
+   "hamstrings-lateral"
+  ],
+  "ms": []
+ },
+ {
+  "id": "On_Your_Side_Quad_Stretch",
+  "group": "Giãn cơ",
+  "name": "On Your Side Quad Stretch",
+  "vi": "Giãn đùi trước nằm nghiêng",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [],
+  "steps": [
+   "Start off by lying on your right side, with your right knee bent at a 90-degree angle resting on the floor in front of you (this stabilizes the torso).",
+   "Bend your left knee behind you and hold your left foot with your left hand. To stretch your hip flexor, press your left hip forward as you push your left foot back into your hand. Switch sides."
+  ],
+  "images": [
+   "img/On_Your_Side_Quad_Stretch_0.jpg",
+   "img/On_Your_Side_Quad_Stretch_1.jpg"
+  ],
+  "stepsVi": [
+   "Nằm nghiêng phải, gối phải gập 90° đặt phía trước để giữ thân.",
+   "Gập gối trái ra sau, tay trái giữ bàn chân.",
+   "Đẩy hông trái ra trước, ấn chân vào tay.",
+   "Đổi bên."
+  ],
+  "mp": [
+   "quads"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Kneeling_Hip_Flexor",
+  "group": "Giãn cơ",
+  "name": "Kneeling Hip Flexor",
+  "vi": "Giãn cơ gập hông",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Đùi trước"
+  ],
+  "secondary": [
+   "Đùi trước"
+  ],
+  "steps": [
+   "Kneel on a mat and bring your right knee up so the bottom of your foot is on the floor and extend your left leg out behind you so the top of your foot is on the floor.",
+   "Shift your weight forward until you feel a stretch in your hip. Hold for 15 seconds, then repeat for your other side."
+  ],
+  "images": [
+   "img/Kneeling_Hip_Flexor_0.jpg",
+   "img/Kneeling_Hip_Flexor_1.jpg"
+  ],
+  "stepsVi": [
+   "Quỳ trên thảm, chân phải bước lên đặt bàn chân xuống sàn, chân trái duỗi ra sau.",
+   "Dồn trọng tâm ra trước đến khi căng vùng hông.",
+   "Giữ 15 giây, đổi bên."
+  ],
+  "mp": [
+   "hip-flexor"
+  ],
+  "ms": [
+   "quads"
+  ]
+ },
+ {
+  "id": "Chest_And_Front_Of_Shoulder_Stretch",
+  "group": "Giãn cơ",
+  "name": "Chest And Front Of Shoulder Stretch",
+  "vi": "Giãn ngực và vai trước",
+  "equipment": "Khác",
+  "level": "Cơ bản",
+  "primary": [
+   "Ngực"
+  ],
+  "secondary": [
+   "Vai"
+  ],
+  "steps": [
+   "Start off by standing with your legs together, holding a bodybar or a broomstick.",
+   "Take a slightly wider than shoulder width grip on the pole and hold it in front of you with your palms facing down.",
+   "Carefully lift the pole up and behind your head."
+  ],
+  "images": [
+   "img/Chest_And_Front_Of_Shoulder_Stretch_0.jpg",
+   "img/Chest_And_Front_Of_Shoulder_Stretch_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng khép chân, cầm gậy rộng hơn vai, lòng bàn tay úp.",
+   "Cẩn thận nâng gậy lên và đưa ra sau đầu."
+  ],
+  "mp": [
+   "chest-upper",
+   "chest-lower"
+  ],
+  "ms": [
+   "shoulder-front"
+  ]
+ },
+ {
+  "id": "One_Arm_Against_Wall",
+  "group": "Giãn cơ",
+  "name": "One Arm Against Wall",
+  "vi": "Giãn xô tì tường",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Xô"
+  ],
+  "secondary": [],
+  "steps": [
+   "From a standing position, place a bent arm against a wall or doorway.",
+   "Slowly lean toward your arm until you feel a stretch in your lats."
+  ],
+  "images": [
+   "img/One_Arm_Against_Wall_0.jpg",
+   "img/One_Arm_Against_Wall_1.jpg"
+  ],
+  "stepsVi": [
+   "Đứng, đặt cánh tay gập lên tường hoặc khung cửa.",
+   "Nghiêng chậm về phía tay đến khi căng cơ xô."
+  ],
+  "mp": [
+   "lats-upper",
+   "lats-mid",
+   "lats-lower"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Shoulder_Stretch",
+  "group": "Giãn cơ",
+  "name": "Shoulder Stretch",
+  "vi": "Giãn vai",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Vai"
+  ],
+  "secondary": [],
+  "steps": [
+   "Reach your left arm across your body and hold it straight."
+  ],
+  "images": [
+   "img/Shoulder_Stretch_0.jpg",
+   "img/Shoulder_Stretch_1.jpg"
+  ],
+  "stepsVi": [
+   "Đưa tay trái ngang qua trước người và giữ thẳng."
+  ],
+  "mp": [
+   "shoulder-front",
+   "shoulder-side",
+   "deltoid-rear"
+  ],
+  "ms": []
+ },
+ {
+  "id": "Childs_Pose",
+  "group": "Giãn cơ",
+  "name": "Child's Pose",
+  "vi": "Tư thế em bé",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Lưng dưới"
+  ],
+  "secondary": [
+   "Mông",
+   "Lưng giữa"
+  ],
+  "steps": [
+   "Get on your hands and knees, walk your hands in front of you.",
+   "Lower your buttocks down to sit on your heels. Let your arms drag along the floor as you sit back to stretch your entire spine.",
+   "Once you settle onto your heels, bring your hands next to your feet and relax. \"breathe\" into your back. Rest your forehead on the floor. Avoid this position if you have knee problems."
+  ],
+  "images": [
+   "img/Childs_Pose_0.jpg",
+   "img/Childs_Pose_1.jpg"
+  ],
+  "stepsVi": [
+   "Chống tay và gối, đưa tay ra trước.",
+   "Hạ mông ngồi lên gót, kéo giãn cột sống.",
+   "Thả lỏng, trán chạm sàn, thở sâu vào lưng.",
+   "Tránh tư thế này nếu gối có vấn đề."
+  ],
+  "mp": [
+   "lower-back-erectors",
+   "lower-back-ql"
+  ],
+  "ms": [
+   "gluteus-maximus",
+   "gluteus-medius",
+   "traps-mid",
+   "traps-lower"
+  ]
+ },
+ {
+  "id": "Cat_Stretch",
+  "group": "Giãn cơ",
+  "name": "Cat Stretch",
+  "vi": "Tư thế con mèo",
+  "equipment": "Không cần",
+  "level": "Cơ bản",
+  "primary": [
+   "Lưng dưới"
+  ],
+  "secondary": [
+   "Lưng giữa",
+   "Cầu vai"
+  ],
+  "steps": [
+   "Position yourself on the floor on your hands and knees.",
+   "Pull your belly in and round your spine, lower back, shoulders, and neck, letting your head drop.",
+   "Hold for 15 seconds."
+  ],
+  "images": [
+   "img/Cat_Stretch_0.jpg",
+   "img/Cat_Stretch_1.jpg"
+  ],
+  "stepsVi": [
+   "Chống tay và gối trên sàn.",
+   "Hóp bụng, cong tròn lưng, vai và cổ, thả đầu xuống.",
+   "Giữ 15 giây."
+  ],
+  "mp": [
+   "lower-back-erectors",
+   "lower-back-ql"
+  ],
+  "ms": [
+   "traps-mid",
+   "traps-lower",
+   "traps-upper"
+  ]
+ }
+]
